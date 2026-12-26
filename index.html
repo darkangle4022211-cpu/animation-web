@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTC Inauguration Ceremony</title>
+    <meta name="description" content="Advanced Skills Technology Center (ASTC) Inauguration Ceremony Terminal">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for futuristic inauguration UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Three.js for 3D Holographic Hand Animation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Ambient Holographic Particles & Cyber Grid -->
+    <div id="canvas-container"></div>
+
+    <!-- Main Inauguration Landing UI -->
+    <main id="inauguration-ui" class="ui-layer">
+        <header class="header-branding">
+            <div class="badge">ASTC BIOMETRIC INAUGURATION TERMINAL</div>
+            <h1 class="glow-text">ADVANCED SKILLS TECHNOLOGY CENTER</h1>
+            <p class="subtitle">PUNJAB TECHNOLOGY UNIVERSITY</p>
+        </header>
+
+        <!-- Interactive Center Zone: Holographic Fingerprint Hand Terminal -->
+        <div id="hand-interaction-area" class="hand-interaction-area">
+            <div id="hologram-stage" class="hologram-stage">
+                <!-- Glowing Circular Biometric Hand Terminal Container -->
+                <div class="hand-glow-card circle-terminal">
+                    <!-- Outer Rotating Hologram Ring -->
+                    <div class="terminal-ring outer-ring"></div>
+                    <div class="terminal-ring inner-ring"></div>
+
+                    <!-- Clean 3D Cyan Biometric Hand Cutout -->
+                    <img id="biometric-hand-img" 
+                         src="hand.jfif" 
+                         alt="3D Holographic Biometric Hand Scanner" 
+                         class="biometric-hand-img"
+                         onerror="this.onerror=null; this.src='hand_fallback.svg';">
+                    
+                    <!-- Interactive Biometric Laser Scan Beam -->
+                    <div class="laser-scan-bar"></div>
+                    
+                    <!-- Auth Status Overlay -->
+                    <div class="auth-status-overlay" id="auth-status">
+                        <span class="auth-text">BIOMETRIC READY</span>
+                    </div>
+                </div>
+
+                <!-- 3D Hologram Pedestal Base Rings -->
+                <div class="hologram-pedestal">
+                    <div class="pedestal-ring ring-1"></div>
+                    <div class="pedestal-ring ring-2"></div>
+                    <div class="pedestal-ring ring-3"></div>
+                    <div class="pedestal-glow"></div>
+                </div>
+            </div>
+            
+            <div class="action-prompt">
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring delay"></div>
+                <button id="inaugurate-btn" class="inaugurate-btn" aria-label="Touch biometric hand to inaugurate">
+                    <span class="btn-icon">⚡</span>
+                    <span class="btn-text">TOUCH HAND TO INAUGURATE ASTC</span>
+                </button>
+            </div>
+        </div>
+
+        <footer class="footer-info">
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">SYSTEM ONLINE • SCAN BIOMETRIC HAND TO INAUGURATE</span>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Seamless Video Experience Layer -->
+    <div id="video-container" class="video-container hidden">
+        <!-- Logo Video Layer -->
+        <video id="logo-video" class="video-element logo-layer" playsinline preload="auto">
+            <source src="logo.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+
+        <!-- Intro Video Layer -->
+        <video id="intro-video" class="video-element intro-layer" playsinline preload="auto">
+            <source src="intro.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+
+        <!-- Stage Ceremony Controls (Subtle overlay for admins/rehearsals) -->
+        <div class="ceremony-controls">
+            <button id="skip-btn" class="skip-btn" title="Skip to Website (Rehearsal shortcut)">
+                <span>SKIP TO WEBSITE</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="5 4 15 12 5 20 5 4"></polygon>
+                    <line x1="19" y1="5" x2="19" y2="19"></line>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Redirect Overlay -->
+    <div id="redirect-overlay" class="redirect-overlay hidden">
+        <div class="spinner"></div>
+        <div class="redirect-title">AUTHENTICATED • REDIRECTING TO ASTC PORTAL</div>
+        <div class="redirect-sub">astc.ptut.edu.pk</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

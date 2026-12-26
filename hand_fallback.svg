@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ffff" stop-opacity="1" />
+      <stop offset="50%" stop-color="#0088ff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#020712" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Outer Glow Aura -->
+  <circle cx="250" cy="250" r="220" fill="url(#cyanGlow)" opacity="0.3" />
+
+  <!-- Biometric Fingerprint Hand Group -->
+  <g filter="url(#glow)" stroke="#00ffff" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <!-- Hand Contour Base -->
+    <path d="M 180,420 C 170,380 150,330 130,280 C 115,240 100,210 120,195 C 140,180 160,210 175,240 C 180,210 185,150 188,110 C 190,80 215,80 218,110 C 220,150 225,200 230,230 C 235,180 240,120 245,75 C 248,45 272,45 275,75 C 280,120 285,180 290,230 C 295,190 305,140 315,100 C 318,75 340,78 342,100 C 345,140 340,200 335,245 C 345,210 360,170 375,145 C 385,130 405,140 400,165 C 385,205 360,260 345,310 C 330,365 310,420 290,430 Z" opacity="0.9" stroke-width="3" />
+
+    <!-- Fingerprint Loops & Curves inside Palm -->
+    <ellipse cx="250" cy="310" rx="45" ry="35" stroke-dasharray="8 4" />
+    <ellipse cx="250" cy="310" rx="35" ry="25" />
+    <ellipse cx="250" cy="310" rx="25" ry="18" stroke-dasharray="6 3" />
+    <ellipse cx="250" cy="310" rx="15" ry="10" />
+    <circle cx="250" cy="310" r="5" fill="#00ffff" />
+
+    <!-- Palm Creases -->
+    <path d="M 150,290 Q 230,330 330,280" />
+    <path d="M 160,250 Q 240,290 320,240" />
+    <path d="M 210,230 Q 250,340 280,410" />
+
+    <!-- Finger Friction Ridges (Horizontal Lines across fingers) -->
+    <!-- Index Finger -->
+    <path d="M 188,130 Q 203,125 218,130" />
+    <path d="M 188,145 Q 203,140 218,145" />
+    <path d="M 189,160 Q 203,155 218,160" />
+    <path d="M 190,175 Q 203,170 218,175" />
+    <path d="M 191,190 Q 203,185 219,190" />
+
+    <!-- Middle Finger -->
+    <path d="M 246,95 Q 260,90 274,95" />
+    <path d="M 246,110 Q 260,105 274,110" />
+    <path d="M 246,125 Q 260,120 274,125" />
+    <path d="M 247,140 Q 260,135 274,140" />
+    <path d="M 247,155 Q 260,150 274,155" />
+    <path d="M 248,170 Q 260,165 275,170" />
+    <path d="M 249,185 Q 260,180 275,185" />
+
+    <!-- Ring Finger -->
+    <path d="M 316,120 Q 328,115 341,120" />
+    <path d="M 315,135 Q 328,130 341,135" />
+    <path d="M 314,150 Q 328,145 340,150" />
+    <path d="M 313,165 Q 327,160 339,165" />
+    <path d="M 312,180 Q 326,175 338,180" />
+
+    <!-- Pinky Finger -->
+    <path d="M 374,165 Q 384,160 395,165" />
+    <path d="M 371,180 Q 382,175 392,180" />
+    <path d="M 367,195 Q 379,190 388,195" />
+    <path d="M 362,210 Q 374,205 383,210" />
+
+    <!-- Thumb -->
+    <path d="M 125,210 Q 138,200 152,215" />
+    <path d="M 132,225 Q 145,215 159,230" />
+    <path d="M 140,240 Q 152,230 165,245" />
+    <path d="M 148,255 Q 160,245 172,260" />
+  </g>
+</svg>
